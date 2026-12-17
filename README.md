@@ -63,7 +63,9 @@ Exploring artificial intelligence, its evolution and its future implications. Di
 
 ## Contribution Activity
 
-<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=arceus6667-art&theme=tokyo-night&hide_border=true"/>
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=arceus6667-art&theme=tokyo-night&hide_border=true&area=true&days=30)](https://github.com/arceus6667-art?tab=overview)
+
+[View my live contribution calendar on GitHub](https://github.com/arceus6667-art?tab=overview#year-list)
 
 ## Contribution Snake
 
@@ -77,7 +79,7 @@ Exploring artificial intelligence, its evolution and its future implications. Di
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=arceus6667-art&color=2563eb&style=for-the-badge)
+![Profile Views with 836 starting offset](https://komarev.com/ghpvc/?username=arceus6667-art&color=2563eb&style=for-the-badge&base=836&label=Views+%28base+836%29)
 
 **Building Technology. Exploring Intelligence. Advancing Knowledge.**
 
